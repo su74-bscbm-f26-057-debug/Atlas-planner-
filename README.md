@@ -9,7 +9,8 @@ A single-file HTML study planner for organizing your week.
 - Task status box (pending / completed)
 
 ## Live site
-https://yourusername.github.io/atlas-planner/
+https://
+su74-bscbm-f26-057.github.io/atlas-planner/
 
 
 
