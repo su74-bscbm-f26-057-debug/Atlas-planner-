@@ -4,7 +4,8 @@ A study planner for students that brings classes, tasks, assignments and quizzes
 
 **Created by Shameer, Arooj Fatima and Alea for Superior University.**
 
-**Live site:** https://USERNAME.github.io/REPOSITORY/
+**Live site:** :
+https://github.com/su74-bscbm-f26-057-debug/Atlas-planner-
 
 ## Features
 - Overview dashboard with completion rate, study streak and task status (pending or completed)
